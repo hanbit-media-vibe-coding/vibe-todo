@@ -1,0 +1,78 @@
+.todo-list-scroll {
+  margin-top: 8px;
+  border-radius: 14px;
+  background: radial-gradient(circle at top, rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.7));
+  border: 1px solid rgba(55, 65, 81, 0.85);
+  box-shadow:
+    0 16px 40px rgba(15, 23, 42, 0.9),
+    0 0 0 1px rgba(15, 23, 42, 0.95) inset;
+  padding: 6px 4px 6px 0;
+  overflow: hidden;
+}
+
+.todo-list {
+  list-style: none;
+  max-height: 260px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.todo-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.todo-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.todo-list::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #4f46e5, #22c55e);
+  border-radius: 999px;
+}
+
+.todo-empty {
+  margin-top: 10px;
+  padding: 20px 14px 16px;
+  border-radius: 14px;
+  border: 1px dashed rgba(148, 163, 184, 0.6);
+  background: radial-gradient(circle at top, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.7));
+  text-align: left;
+}
+
+.todo-empty-orbit {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle at 30% 20%, #e5e7eb, transparent 56%),
+    radial-gradient(circle at 70% 80%, #22c55e, transparent 62%),
+    radial-gradient(circle at 20% 80%, #4f46e5, transparent 62%);
+  box-shadow:
+    0 0 0 1px rgba(148, 163, 184, 0.3),
+    0 0 0 8px rgba(15, 23, 42, 0.95),
+    0 18px 45px rgba(15, 23, 42, 0.9);
+  margin-bottom: 10px;
+}
+
+.todo-empty-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.todo-empty-subtitle {
+  font-size: 12px;
+  color: #9ca3af;
+  line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+  .todo-list-scroll {
+    margin-top: 6px;
+  }
+
+  .todo-list {
+    max-height: 220px;
+  }
+}
+

@@ -1,0 +1,90 @@
+.todo-input-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.todo-input-shell {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 999px;
+  background: radial-gradient(circle at top left, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.6));
+  border: 1px solid rgba(148, 163, 184, 0.45);
+  box-shadow:
+    0 10px 30px rgba(15, 23, 42, 0.8),
+    0 0 0 1px rgba(15, 23, 42, 0.9) inset;
+}
+
+.todo-input-accent {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: radial-gradient(circle at 30% 30%, #a5b4fc, #4ade80);
+  box-shadow:
+    0 0 0 4px rgba(163, 230, 53, 0.14),
+    0 0 14px rgba(129, 140, 248, 0.8);
+}
+
+.todo-input-field {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #e5e7eb;
+  font-size: 14px;
+}
+
+.todo-input-field::placeholder {
+  color: #6b7280;
+}
+
+.todo-input-submit {
+  border-radius: 999px;
+  border: none;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(135deg, #4f46e5, #22c55e);
+  color: #f9fafb;
+  box-shadow:
+    0 10px 30px rgba(34, 197, 94, 0.55),
+    0 0 0 1px rgba(15, 23, 42, 0.8);
+  transition:
+    transform 0.12s ease,
+    box-shadow 0.15s ease,
+    filter 0.15s ease,
+    opacity 0.15s ease;
+  white-space: nowrap;
+}
+
+.todo-input-submit:hover:not(:disabled) {
+  transform: translateY(-1px);
+  filter: brightness(1.03);
+  box-shadow:
+    0 16px 38px rgba(34, 197, 94, 0.65),
+    0 0 0 1px rgba(15, 23, 42, 0.9);
+}
+
+.todo-input-submit:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow:
+    0 10px 24px rgba(34, 197, 94, 0.5),
+    0 0 0 1px rgba(15, 23, 42, 0.9);
+}
+
+.todo-input-submit:disabled {
+  opacity: 0.5;
+  cursor: default;
+  box-shadow: none;
+}
+
+@media (max-width: 400px) {
+  .todo-input-submit {
+    padding-inline: 10px;
+  }
+}
+

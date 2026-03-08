@@ -1,0 +1,71 @@
+.todo-panel {
+  margin-top: 10px;
+  border-radius: 18px;
+  padding: 12px 10px 10px;
+  background: radial-gradient(circle at top left, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.6));
+  border: 1px solid rgba(148, 163, 184, 0.32);
+  box-shadow:
+    0 18px 40px rgba(15, 23, 42, 0.85),
+    0 0 0 1px rgba(15, 23, 42, 0.95) inset;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 420px;
+  overflow: hidden;
+}
+
+.todo-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2px;
+  padding: 0 2px;
+}
+
+.todo-count {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.todo-count strong {
+  color: #e5e7eb;
+  font-weight: 600;
+}
+
+.todo-clear {
+  border: none;
+  background: transparent;
+  color: #a5b4fc;
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition:
+    background-color 0.18s ease,
+    color 0.18s ease,
+    transform 0.12s ease;
+}
+
+.todo-clear:hover {
+  background: rgba(79, 70, 229, 0.18);
+  color: #e0e7ff;
+  transform: translateY(-1px);
+}
+
+.todo-clear:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 480px) {
+  .todo-panel {
+    max-height: 380px;
+  }
+
+  .todo-meta {
+    padding-inline: 1px;
+  }
+}
+

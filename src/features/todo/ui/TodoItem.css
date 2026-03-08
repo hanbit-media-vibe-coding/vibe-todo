@@ -1,0 +1,104 @@
+.todo-item {
+  padding-inline: 6px;
+}
+
+.todo-item + .todo-item {
+  margin-top: 4px;
+}
+
+.todo-item-body {
+  width: 100%;
+  border: none;
+  outline: none;
+  border-radius: 999px;
+  padding: 8px 10px 8px 8px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 8px;
+  align-items: center;
+  background: radial-gradient(circle at top left, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.6));
+  color: #e5e7eb;
+  cursor: pointer;
+  box-shadow:
+    0 10px 30px rgba(15, 23, 42, 0.9),
+    0 0 0 1px rgba(15, 23, 42, 0.9) inset;
+  transition:
+    background-color 0.15s ease,
+    box-shadow 0.15s ease,
+    transform 0.12s ease,
+    opacity 0.15s ease;
+}
+
+.todo-item-body:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 14px 34px rgba(15, 23, 42, 0.95),
+    0 0 0 1px rgba(55, 65, 81, 0.8) inset;
+}
+
+.todo-item-body.is-completed {
+  opacity: 0.7;
+  background: radial-gradient(circle at bottom right, rgba(31, 41, 55, 0.95), rgba(15, 23, 42, 0.85));
+}
+
+.todo-check {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.9);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 30% 30%, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.6));
+}
+
+.todo-check.is-completed {
+  border-color: transparent;
+  background: conic-gradient(from 140deg, #4f46e5, #22c55e, #4ade80);
+  box-shadow:
+    0 0 0 1px rgba(15, 23, 42, 0.9),
+    0 8px 18px rgba(34, 197, 94, 0.55);
+}
+
+.todo-check-mark {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #f9fafb;
+}
+
+.todo-text {
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.todo-item-body.is-completed .todo-text {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.todo-remove {
+  font-size: 16px;
+  color: #6b7280;
+  padding: 4px;
+  border-radius: 999px;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease,
+    transform 0.12s ease;
+}
+
+.todo-remove:hover {
+  background: rgba(248, 113, 113, 0.16);
+  color: #fecaca;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 480px) {
+  .todo-item-body {
+    padding-inline: 8px;
+  }
+}
+

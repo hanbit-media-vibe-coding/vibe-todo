@@ -1,0 +1,77 @@
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.app-shell {
+  width: 100%;
+  max-width: 480px;
+  background: radial-gradient(circle at top right, #1f2937, #020617 70%);
+  border-radius: 24px;
+  padding: 20px 18px 18px;
+  box-shadow:
+    0 24px 80px rgba(15, 23, 42, 0.95),
+    0 0 0 1px rgba(148, 163, 184, 0.1);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: #e5e7eb;
+}
+
+.app-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.app-badge {
+  align-self: flex-start;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(8, 47, 73, 0.9);
+  color: #bae6fd;
+  border: 1px solid rgba(56, 189, 248, 0.4);
+}
+
+.app-title {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.app-subtitle {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #cbd5f5;
+}
+
+.app-main {
+  margin-top: 4px;
+}
+
+.app-footer {
+  margin-top: 4px;
+  font-size: 11px;
+  color: #9ca3af;
+  display: flex;
+  justify-content: flex-end;
+}
+
+@media (max-width: 480px) {
+  .app-shell {
+    padding: 18px 14px 14px;
+    border-radius: 20px;
+  }
+
+  .app-title {
+    font-size: 22px;
+  }
+}
+

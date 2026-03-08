@@ -1,0 +1,28 @@
+<svg width="512" height="512" viewBox="0 0 192 192" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- J@ ¨É 0½ -->
+  <rect width="192" height="192" rx="48" fill="#020617"/>
+  <!-- ø|¸¸ X -->
+  <defs>
+    <linearGradient id="vibe-grad-512" x1="32" y1="24" x2="168" y2="176" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#22C55E"/>
+    </linearGradient>
+    <filter id="shadow-512" x="32" y="40" width="144" height="136" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <!-- @@\ Ð $| -->
+  <circle cx="96" cy="72" r="52" fill="url(#vibe-grad-512)" fill-opacity="0.26"/>
+  <!-- ´l tÜ -->
+  <g filter="url(#shadow-512)">
+    <rect x="40" y="56" width="112" height="88" rx="22" fill="#020617" stroke="url(#vibe-grad-512)" stroke-width="3"/>
+  </g>
+  <!-- ´l DtX -->
+  <circle cx="72" cy="96" r="18" fill="url(#vibe-grad-512)"/>
+  <path d="M65 96.5L70.5 102L79.5 90.5" stroke="#F9FAFB" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- M¤¸ |x -->
+  <rect x="94" y="86" width="44" height="4.2" rx="2.1" fill="#1F2937"/>
+  <rect x="94" y="96" width="38" height="4.2" rx="2.1" fill="#1F2937"/>
+  <rect x="94" y="106" width="28" height="4.2" rx="2.1" fill="#1F2937"/>
+</svg>
+
