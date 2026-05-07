@@ -1,17 +1,25 @@
+/* 
+  전체 배경색을 연한 하늘색으로 변경하고 모션 효과 추가
+*/
 .todo-panel {
   margin-top: 10px;
   border-radius: 18px;
   padding: 12px 10px 10px;
-  background: radial-gradient(circle at top left, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.6));
-  border: 1px solid rgba(148, 163, 184, 0.32);
+  /* 연한 하늘색 그라데이션 배경 */
+  background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 80%);
+  border: 1px solid rgba(148, 163, 184, 0.18);
   box-shadow:
-    0 18px 40px rgba(15, 23, 42, 0.85),
-    0 0 0 1px rgba(15, 23, 42, 0.95) inset;
+    0 18px 40px rgba(186, 230, 253, 0.35),
+    0 0 0 1px rgba(186, 230, 253, 0.25) inset;
   display: flex;
   flex-direction: column;
   gap: 8px;
   max-height: 420px;
   overflow: hidden;
+  /* 부드럽게 배경색과 그림자에 트랜지션 적용 */
+  transition: 
+    background 0.7s cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 0.45s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .todo-meta {
